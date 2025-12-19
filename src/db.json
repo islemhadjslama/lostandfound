@@ -1,0 +1,96 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Alice",
+      "email": "alice@example.com",
+      "password": "1234"
+    },
+    {
+      "id": "2",
+      "name": "Bob",
+      "email": "bob@example.com",
+      "password": "1234"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Electronics"
+    },
+    {
+      "id": "2",
+      "name": "Clothing"
+    },
+    {
+      "id": "3",
+      "name": "Documents"
+    },
+    {
+      "id": "4",
+      "name": "Accessories"
+    },
+    {
+      "id": "93c5",
+      "name": "animal"
+    }
+  ],
+  "items": [
+    {
+      "id": "1",
+      "title": "Lost iPhone",
+      "description": "Black iPhone X lost near park.",
+      "image": "",
+      "categoryId": 1,
+      "categoryName": "Electronics",
+      "location": "sousse",
+      "contactNumber": "+1234567890",
+      "type": "lost",
+      "userId": 1,
+      "userName": "Alice",
+      "createdAt": "2025-12-19T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "title": "Found Wallet",
+      "description": "Brown leather wallet found on street.",
+      "image": "",
+      "categoryId": 4,
+      "categoryName": "Accessories",
+      "location": "5th Avenue",
+      "contactNumber": "+0987654321",
+      "type": "found",
+      "userId": 2,
+      "userName": "Bob",
+      "createdAt": "2025-12-19T11:00:00Z"
+    },
+    {
+      "id": "4",
+      "title": "Found Passport",
+      "description": "Passport found near train station.",
+      "image": "",
+      "categoryId": 3,
+      "categoryName": "Documents",
+      "location": "Main Train Station",
+      "contactNumber": "+2223334444",
+      "type": "found",
+      "userId": 2,
+      "userName": "Bob",
+      "createdAt": "2025-12-19T13:00:00Z"
+    },
+    {
+      "id": "5",
+      "title": "Cat",
+      "description": "an orange cat ",
+      "image": "data:image/jpeg;base64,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",
+      "categoryId": "93c5",
+      "categoryName": "animal",
+      "location": "sousse",
+      "contactNumber": "+1234567890",
+      "type": "lost",
+      "userId": "1",
+      "userName": "Alice",
+      "createdAt": "2025-12-19T21:25:59.917Z"
+    }
+  ]
+}

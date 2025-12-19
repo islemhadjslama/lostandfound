@@ -1,0 +1,16 @@
+<input
+  type="text"
+  class="form-control"
+  placeholder="Search location..."
+  (input)="search($event.target.value)"
+/>
+
+<ul class="list-group position-absolute w-100" *ngIf="suggestions.length">
+  <li
+    class="list-group-item list-group-item-action"
+    *ngFor="let s of suggestions"
+    (click)="selectLocation(s)"
+  >
+    {{ s.display_name }}
+  </li>
+</ul>

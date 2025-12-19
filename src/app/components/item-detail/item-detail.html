@@ -1,0 +1,32 @@
+<div class="container my-4">
+  <div class="card shadow-sm">
+    <div class="card-header d-flex justify-content-between align-items-center">
+      <h4>{{ item.title }}</h4>
+      <span class="badge"
+            [class.bg-danger]="item.type === 'lost'"
+            [class.bg-success]="item.type === 'found'">
+        {{ item.type | uppercase }}
+      </span>
+    </div>
+
+    <img *ngIf="item.image"
+         [src]="item.image"
+         class="card-img-top"
+         alt="Item Image"
+         style="max-height: 400px; object-fit: cover;">
+
+    <div class="card-body">
+      <p class="card-text">{{ item.description }}</p>
+
+      <ul class="list-group list-group-flush mb-3">
+        <li class="list-group-item"><strong>Category:</strong> {{ item.categoryName }}</li>
+        <li class="list-group-item"><strong>Location:</strong> {{ item.location }}</li>
+        <li class="list-group-item"><strong>Contact:</strong> {{ item.contactNumber }}</li>
+        <li class="list-group-item"><strong>Posted by:</strong> {{ item.userName }}</li>
+        <li class="list-group-item"><strong>Created at:</strong> {{ item.createdAt | date:'medium' }}</li>
+      </ul>
+
+      <button class="btn btn-secondary" (click)="goBack()">Back</button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,9 @@
+<div class="container mt-3">
+  <app-item-card
+    *ngFor="let item of items"
+    [item]="item"
+    [isOwner]="true"
+    (editItem)="edit($event)"
+    (deleteItem)="delete($event)">
+  </app-item-card>
+</div>

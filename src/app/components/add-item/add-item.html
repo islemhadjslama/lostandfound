@@ -1,0 +1,50 @@
+<form class="card p-3" (ngSubmit)="save()">
+
+  <input class="form-control mb-2"
+         [(ngModel)]="item.title"
+         name="title"
+         placeholder="Title" required>
+
+  <textarea class="form-control mb-2"
+            [(ngModel)]="item.description"
+            name="description"
+            placeholder="Description"></textarea>
+
+  <select class="form-select mb-2"
+          [(ngModel)]="item.categoryId"
+          name="category"
+          (change)="onCategoryChange($event)">
+    <option *ngFor="let c of categories" [value]="c.id">
+      {{ c.name }}
+    </option>
+    <option [value]="0">Other</option>
+  </select>
+
+  <input *ngIf="showNewCategory"
+         class="form-control mb-2"
+         [(ngModel)]="newCategory"
+         name="newCategory"
+         placeholder="New category">
+
+  <!-- Location Autocomplete -->
+  <app-location-autocomplete
+    (locationSelected)="onLocationSelected($event)">
+  </app-location-autocomplete>
+
+  <input class="form-control mb-2"
+         [(ngModel)]="item.contactNumber"
+         name="contactNumber"
+         placeholder="Contact number">
+
+  <input type="file" class="form-control mb-2"
+         (change)="onImage($event)">
+
+  <select class="form-select mb-3"
+          [(ngModel)]="item.type"
+          name="type">
+    <option value="lost">Lost</option>
+    <option value="found">Found</option>
+  </select>
+
+  <button class="btn btn-primary w-100">{{ isEdit ? 'Update' : 'Post' }}</button>
+</form>
